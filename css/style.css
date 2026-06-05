@@ -1,0 +1,106 @@
+/* Page background */
+body{
+
+    background:
+    linear-gradient(
+    135deg,
+    #0d6efd,
+    #6f42c1);
+
+    min-height:100vh;
+}
+
+/* Form Card */
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px
+    rgba(0,0,0,0.1);
+}
+
+/* Hide all steps initially */
+.form-step{
+
+    display:none;
+}
+
+/* Show active step */
+.form-step.active{
+
+    display:block;
+}
+
+/* Progress bar height */
+.progress{
+
+    height:25px;
+}
+
+/* Smooth button effects */
+.btn{
+
+    transition:0.3s;
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+}
+
+/* STEP INDICATORS */
+
+.step-indicator{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:20px;
+}
+
+/* Circle */
+
+.step-circle{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    background:#dee2e6;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:bold;
+}
+
+/* Active Circle */
+
+.active-circle{
+
+    background:#0d6efd;
+
+    color:white;
+}
+
+/* Connecting Line */
+
+.step-line{
+
+    width:60px;
+
+    height:4px;
+
+    background:#dee2e6;
+}
